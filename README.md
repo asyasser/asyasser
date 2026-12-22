@@ -1,7 +1,9 @@
-<h1 align="center">Hi 👋, I'm Yasser</h1>
-<h2 align="center">AI | Data Engineering </h3>
+<div align="center">
+  <h1>Hi 👋, I'm Yasser</h1>
+  <p><strong>AI | Data Engineering</strong></p>
+  <p><em>Plumbing pipelines to do the heavy lifting so AI doesn't hallucinate</em></p>
+</div>
 
-<h3 align="center">Plumbing pipelines to do the heavy lifting so AI doesn't hallucinate</h4>
 
 ## Projects : 
 - [Energy Consumption Forecasting System](https://github.com/asyasser/household_power_consumption/tree/main)
