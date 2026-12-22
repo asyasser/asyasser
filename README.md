@@ -1,10 +1,8 @@
 <h1 align="center">Hi 👋, I'm Yasser</h1>
-<h3 align="center">AI | Data Engineer</h3>
+<h3 align="center">AI | Data Engineering </h3>
 
-
+Teaching pipelines to do the heavy lifting so AI doesn't hallucinate
 ---
-
--  Passionate about **Data and AI Engineering **
 
 ---
 ## Projects : 
