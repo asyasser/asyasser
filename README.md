@@ -1,10 +1,8 @@
 <h1 align="center">Hi 👋, I'm Yasser</h1>
 <h3 align="center">AI | Data Engineering </h3>
 
-Teaching pipelines to do the heavy lifting so AI doesn't hallucinate
----
+<h4 align="center">Teaching pipelines to do the heavy lifting so AI doesn't hallucinate</h4>
 
----
 ## Projects : 
 - [Energy Consumption Forecasting System](https://github.com/asyasser/household_power_consumption/tree/main)
 - [IMDB Movie Review Sentiment Analysis Using Fine-Tuned DistilBERT](https://github.com/asyasser/IMDB_review_sentiment_analysis)
@@ -44,10 +42,3 @@ Teaching pipelines to do the heavy lifting so AI doesn't hallucinate
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![VSCode](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
----
-
-
----
-
-## 📫 Contact
-- LinkedIn: https://www.linkedin.com/in/yasser-assou/
