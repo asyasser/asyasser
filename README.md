@@ -1,13 +1,10 @@
 <h1 align="center">Hi 👋, I'm Yasser</h1>
-<h3 align="center">AI Student| Data Scientist | AI Enthusiast</h3>
+<h3 align="center">AI | Data Engineer</h3>
 
 
 ---
 
-## 🚀 About Me
-- 🎓 I am a **Artificial Intelligence & Applications** student
-- 💻 Passionate about **Machine Learning, Deep Learning, and Data Engineering**
-- 🔍 Always exploring new technologies and improving my skills
+-  Passionate about **Data and AI Engineering **
 
 ---
 ## Projects : 
@@ -30,7 +27,6 @@
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=seaborn&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 
 ### **Databases & Data Engineering**
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
@@ -39,7 +35,6 @@
 ![Data Warehousing](https://img.shields.io/badge/Data%20Warehousing-4A90E2?style=for-the-badge&logo=databricks&logoColor=white)
 
 ### **Big Data & Cloud Tools**
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![GCP](https://img.shields.io/badge/GCP-F05032?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![Talend](https://img.shields.io/badge/Talend-FF6D00?style=for-the-badge&logo=talend&logoColor=white)
 ![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black)
